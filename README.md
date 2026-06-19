@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi, I'm Artemy Khramov 👋
 
-<!--
-**Artemy-Khramov/Artemy-Khramov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & Principal Engineer** at [KHRAMOV STUDIO](https://github.com/KHRAMOV-STUDIO) — a software engineering consultancy.
 
-Here are some ideas to get you started:
+I design, build, and operate complex software systems: platform engineering, distributed systems, cloud infrastructure, and AI integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏗 Software architecture & platform engineering
+- ☁️ Kubernetes, DevOps, cloud infrastructure (AWS, Terraform)
+- 🤖 AI / ML integration in production systems
+- 📍 Batumi, Georgia
+
+### Connect
+- 🌐 [khramovstudio.com](https://khramovstudio.com)
+- 💼 [LinkedIn](https://linkedin.com/in/artemy-khramov)
+- 🐦 [X / Twitter](https://x.com/khramovstudio)
+- ✉️ contact@khramovstudio.com
